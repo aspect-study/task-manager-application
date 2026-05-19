@@ -1,0 +1,18 @@
+{
+  "frontendFolder": "C:/Users/ADMIN/IdeaProjects/task-manager-application/task-manager-application/./src/main/frontend",
+  "themeFolder": "themes",
+  "themeResourceFolder": "C:/Users/ADMIN/IdeaProjects/task-manager-application/task-manager-application/./src/main/frontend/generated/jar-resources",
+  "staticOutput": "C:/Users/ADMIN/IdeaProjects/task-manager-application/task-manager-application/target/classes/META-INF/VAADIN/webapp/VAADIN/static",
+  "generatedFolder": "generated",
+  "statsOutput": "C:\\Users\\ADMIN\\IdeaProjects\\task-manager-application\\task-manager-application\\target\\classes\\META-INF\\VAADIN\\config",
+  "frontendBundleOutput": "C:\\Users\\ADMIN\\IdeaProjects\\task-manager-application\\task-manager-application\\target\\classes\\META-INF\\VAADIN\\webapp",
+  "devBundleOutput": "C:/Users/ADMIN/IdeaProjects/task-manager-application/task-manager-application/target/dev-bundle/webapp",
+  "devBundleStatsOutput": "C:/Users/ADMIN/IdeaProjects/task-manager-application/task-manager-application/target/dev-bundle/config",
+  "i18nOutput": "target/classes/vaadin-i18n",
+  "jarResourcesFolder": "C:/Users/ADMIN/IdeaProjects/task-manager-application/task-manager-application/./src/main/frontend/generated/jar-resources",
+  "themeName": "my-theme",
+  "clientServiceWorkerSource": "C:\\Users\\ADMIN\\IdeaProjects\\task-manager-application\\task-manager-application\\target\\sw.ts",
+  "pwaEnabled": false,
+  "offlineEnabled": false,
+  "offlinePath": "'offline.html'"
+}
